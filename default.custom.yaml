@@ -1,0 +1,8 @@
+patch:
+  menu:
+    page_size: 8
+  schema_list:
+    - schema: rime_ice
+    # - schema: shanren
+    - schema: shanren_sc
+    # - schema: japanese
